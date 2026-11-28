@@ -21,6 +21,8 @@ https://sistem-kepegawaian-chi.vercel.app/
 💻 *Repository* 
 https://github.com/khalilurrahmanmahdi12/sistem_kepegawaian
 
+💼 **Portofolio**: https://www.khalilportofolio.web.id/
+
 ---
 
 ✨ Fitur Utama
